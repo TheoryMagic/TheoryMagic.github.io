@@ -406,6 +406,13 @@ div.ra {
     .menu-item { margin: 4px 0; }
     #layout-content { min-width: 0; width: auto; padding: 0 22px 20px; }
     #toptitle h1 { color: #274878; }
+    .zh-name {
+      font-family: "Noto Serif SC", "Songti SC", "SimSun", serif;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    #toptitle .zh-name { font-size: 0.78em; margin-left: 0.2em; letter-spacing: 0.06em; }
+    .education-entry .zh-name { font-size: 0.88em; color: #444; margin-left: 0.15em; }
     h2 { color: #274878; line-height: 1.2; }
     h3 { color: #222; line-height: 1.35; padding-top: 0; }
     p, li { line-height: 1.5; }
@@ -487,7 +494,7 @@ div.ra {
       <div class="menu-item"><a href="#contact">Contact</a></div>
     </nav>
     <main id="layout-content">
-      <div id="toptitle"><h1>Haoyang Hong</h1></div>
+      <div id="toptitle"><h1>Haoyang Hong <span class="zh-name" lang="zh-Hans">洪浩洋</span></h1></div>
       <div class="profile">
         <img class="portrait" src="assets/me.jpg" alt="Portrait of Haoyang Hong" width="131" height="157" fetchpriority="high">
         <div>
@@ -638,7 +645,7 @@ div.ra {
       </div>
       <div class="education-entry">
         <div class="entry-heading">
-          <h3>University of Science and Technology of China</h3>
+          <h3>University of Science and Technology of China <span class="zh-name" lang="zh-Hans">中国科学技术大学</span></h3>
           <span class="entry-meta">September 2020–July 2024</span>
         </div>
         <p><strong>B.S. in Statistics</strong> · School of the Gifted Young</p>
